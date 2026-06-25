@@ -1,9 +1,5 @@
 # Recommendation-System
 Simple recommendation system using Python
-# Recommendation System
-
-## Author
-Prathibha Bashaboina
 
 ## Project Overview
 This project is a simple Recommendation System developed using Python. The system recommends items to users based on their interests and preferences. Recommendation systems are widely used in online shopping websites, movie streaming platforms, music applications, and social media to provide personalized suggestions.
